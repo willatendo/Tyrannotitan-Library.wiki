@@ -6,12 +6,19 @@ In your repositories (Not in the buildscript) the following to it. This accesses
 
 `
 repositories {
+
     maven {
+
         url "https://cursemaven.com"
+
         content {
+
             includeGroup "curse.maven"
+
         }
+
     }
+
 }
 `
 
