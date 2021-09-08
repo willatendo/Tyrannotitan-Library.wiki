@@ -5,6 +5,7 @@ Installing Tyrannotitan Library into your mod should be a relatively simple task
 In your repositories (Not in the buildscript) the following to it. This accesses the repository for Cursemaven.
 
 `
+
 repositories {
 
     maven {
@@ -20,6 +21,7 @@ repositories {
     }
 
 }
+
 `
 
 Next, in the dependencies of your build.gradle, add the following.
